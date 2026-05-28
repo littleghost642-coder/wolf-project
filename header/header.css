@@ -1,0 +1,207 @@
+/* =========================================
+   HTML / BODY
+========================================= */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  height: 170px;
+
+  overflow: hidden;
+
+  background: transparent;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.wolf-header {
+  position: relative;
+
+  width: 1440px;
+  height: 170px;
+
+  margin: 0 auto;
+
+  font-family: "Montserrat", sans-serif;
+}
+
+/* =========================================
+   SAFE ISOLATION
+========================================= */
+
+.wolf-header *,
+.wolf-header *::before,
+.wolf-header *::after {
+  box-sizing: border-box;
+}
+
+.wolf-header img {
+  display: block;
+
+  max-width: none;
+
+  border: 0;
+}
+
+.wolf-header svg {
+  width: 14px;
+  height: 14px;
+
+  display: block;
+
+  flex: none;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.wolf-header__logo {
+  position: absolute;
+
+  top: 0;
+  left: 50px;
+
+  width: 92px;
+  height: 170px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  z-index: 10;
+
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.wolf-header__logo:hover {
+  transform: scale(1.03);
+
+  opacity: 0.9;
+}
+
+.wolf-header__logo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+/* =========================================
+   PANEL
+========================================= */
+
+.wolf-header__panel {
+  position: absolute;
+
+  top: 40px;
+  left: 58px;
+
+  width: 1340px;
+  height: 50px;
+
+  background: rgba(0, 0, 0, 0.82);
+
+  border-radius: 2px;
+
+  backdrop-filter: blur(2px);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px 0 120px;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.wolf-header__nav {
+  display: flex;
+
+  align-items: center;
+
+  gap: 90px;
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+.wolf-header__link {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 300;
+
+  transition:
+    color 0.25s ease,
+    transform 0.2s ease;
+}
+
+.wolf-header__link:hover {
+  color: #f4bf4f;
+
+  transform: translateY(-2px);
+}
+
+.wolf-header__link:active {
+  transform: scale(0.97);
+}
+
+/* =========================================
+   PROFILE
+========================================= */
+
+.wolf-header__profile {
+  width: 72px;
+  height: 40px;
+
+  background: #f4bf4f;
+
+  border-radius: 999px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 2px;
+
+  cursor: pointer;
+
+  transition: transform 0.2s ease;
+}
+
+.wolf-header__profile:hover {
+  transform: scale(1.05);
+}
+
+/* =========================================
+   PROFILE TEXT
+========================================= */
+
+.wolf-header__profile span {
+  color: white;
+
+  font-size: 9px;
+  font-weight: 300;
+
+  letter-spacing: 0.05em;
+
+  line-height: 1;
+}

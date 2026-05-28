@@ -1,0 +1,41 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: transparent;
+
+  overflow: hidden;
+}
+
+/* САМ ФУТЕР */
+
+.wolf-footer {
+  position: fixed;
+
+  left: 50%;
+  bottom: 0;
+
+  transform: translateX(-50%);
+
+  width: 1440px;
+  height: 250px;
+
+  z-index: 999999;
+
+  pointer-events: none;
+}
+
+/* КАРТИНКА */
+
+.wolf-footer__image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}

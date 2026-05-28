@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Common Style Variables */
+
+  /* Color */
+  --color-goldenrod: #fbc04c;
+  --color-gray: rgba(0, 0, 0, 0.49);
+  --color-white: #fff;
+
+  /* Padding */
+  --padding-10: 0.625rem;
+  --padding-32: 2rem;
+
+  /* Font */
+  --font-inherit: inherit;
+  --font-inter: Inter;
+
+  /* FontSize */
+  --fs-24: 1.5rem;
+  --fs-inherit: inherit;
+}

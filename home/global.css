@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Common Style Variables */
+}
+
+
+.image-6-icon:hover {
+  transform: scale(1.03);
+
+  filter: brightness(1.1);
+}
